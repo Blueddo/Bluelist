@@ -1,3 +1,5 @@
 #EXTM3U $BorpasFileFormat="1" $NestedGroupsSeparator="/"
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",ibadam77
+https://pull-w5-sg01.tiktokcdn-us.com/stage/stream-2138169713941545006_ld5.flv?expire=1797651056&sign=33c8800569414d44c25b73e1836314c7
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",mairi_mihoy_official
-https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273476834269594945_ld5.flv?expire=1797649575&sign=ca519ca2cf04899db0f982637c76b8e2
+https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273476834269594945_ld5.flv?expire=1797651080&sign=07f067c503074515e59d2b28e17ebd4f
