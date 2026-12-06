@@ -1,7 +1,13 @@
 #EXTM3U $BorpasFileFormat="1" $NestedGroupsSeparator="/"
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",viktoria123_40
+https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273485557678212417_ld5.flv?expire=1797755453&sign=7ffbc738ddf9698cfb4dbc756a90a4cf
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",mainandros1
-https://pull-flv-l77-tt04.tiktokcdn-us.com/stage/stream-1273485156032185941_ld5.flv?expire=1797753943&sign=9c5c49c3bf8f2dfe5e79f4411674a4bf
+https://pull-flv-l77-tt04.tiktokcdn-us.com/stage/stream-1273485156032185941_ld5.flv?expire=1797755453&sign=e05764e69da17a826f31c092328c3ea1
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",xristosdimitroulis
+https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273485567477155137_ld5.flv?expire=1797755461&sign=d8fd357b959f59008dc8dc8209b7c2b6
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",pantelis_kaf
-https://pull-f5-tt04.tiktokcdn-us.com/game/stream-1273485277566862669_ld5.flv?expire=1797753954&sign=9b37ab3c6f4b55c9c92a4e9bd5213f1b
+https://pull-f5-tt04.tiktokcdn-us.com/game/stream-1273485277566862669_ld5.flv?expire=1797755464&sign=abd0faab72abfd4b600610a62ddb76ef
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",mairi_mihoy_official
-https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273484750090143041_ld5.flv?expire=1797753963&sign=cb29347e5ff4307b7ce5cb72d860364b
+https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273484750090143041_ld5.flv?expire=1797755472&sign=2c2d0c92390390fc9891b16682d2c4ce
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",ckgallery_
+https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273485654652355905_ld5.flv?expire=1797755473&sign=70df30a5d40f4aaa4ae8f99280fdd9c6
