@@ -1,31 +1,39 @@
 #EXTM3U $BorpasFileFormat="1" $NestedGroupsSeparator="/"
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",androniki.nikaki2
+https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273528043427595585_ld5.flv?expire=1798387571&sign=26d02902180298390be1d3a1ca6436c1
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",orinimelissa
-https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273526927677457729_ld5.flv?expire=1798385457&sign=c0ba0e82f96eaed0363d253dac2a027e
+https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273526927677457729_ld5.flv?expire=1798387572&sign=952312f3d026c2ed84455cd15a00c71d
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",linamistiliadou
-https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273527321403327809_ld5.flv?expire=1798385458&sign=946feec8999a296b573e7c535c20cfcf
+https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273527321403327809_ld5.flv?expire=1798387573&sign=74382f1c200704ccc90138cf87f3f12b
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",riaki_na_96
-https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273527900086994241_ld5.flv?expire=1798385455&sign=d9b7d39a256391c199ad521cc393caff
+https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273527900086994241_ld5.flv?expire=1798387573&sign=deb292363fa091e66baf2aa78fe54cd6
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",o.tsolias.tis.geitonias
+https://pull-f5-tt04.tiktokcdn-us.com/game/stream-1273527724866274637_ld5.flv?expire=1798387574&sign=f7058341a5d616172a676b3cf427a13f
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",efi_mpalampani
-https://pull-flv-l77-tt04.tiktokcdn-us.com/stage/stream-1273527728956245589_ld5.flv?expire=1798385464&sign=23197ce6540b18d4a107450a2b8a0884
+https://pull-flv-l77-tt04.tiktokcdn-us.com/stage/stream-1273527728956245589_ld5.flv?expire=1798387578&sign=78958e2b6d1f2b4a7570da3906badaf3
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",pantelis_kaf
-https://pull-f5-tt04.tiktokcdn-us.com/game/stream-1273527920486253901_or4.flv?expire=1798385464&sign=85181cd5a4e64bfcbbb724a6ecbdb81e
+https://pull-f5-tt04.tiktokcdn-us.com/game/stream-1273527920486253901_ld5.flv?expire=1798387578&sign=c0e14ecfc970e1d48f1aaa9f4ad282f8
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",alexandravahtanidou
+https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273527990751855937_ld5.flv?expire=1798387579&sign=3b0cbb6d04151d1e362133c20b0ce898
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",itslazos
-https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273527453742269761_ld5.flv?expire=1798385467&sign=0f8e1e88970f87104f8e269f32313612
-#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",michalis_evripiotis
-https://pull-flv-l77-tt04.tiktokcdn-us.com/stage/stream-1273527306039068245_ld5.flv?expire=1798385467&sign=7625721c40eafba508cf4133c14b80ba
-#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",goldie__slayer
-https://pull-flv-f77-tt04.tiktokcdn-us.com/game/stream-1273527332006528333_ld5.flv?expire=1798385468&sign=1040daee1385fd261489e362cb315410
+https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273527453742269761_ld5.flv?expire=1798387581&sign=1d4d09778ed4427a28b60afd2132cc66
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",dimnicklive
-https://pull-flv-f77-tt04.tiktokcdn-us.com/game/stream-1273527819486102861_ld5.flv?expire=1798385468&sign=f4284dbb120047e28e06cc8303c42520
+https://pull-flv-f77-tt04.tiktokcdn-us.com/game/stream-1273527819486102861_ld5.flv?expire=1798387581&sign=bf1a39cee7cb6966aca5a867b5b3950c
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",michalis_evripiotis
+https://pull-flv-l77-tt04.tiktokcdn-us.com/stage/stream-1273527306039068245_ld5.flv?expire=1798387581&sign=12d36b4124acf979bfa688857fe45def
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",goldie__slayer
+https://pull-flv-f77-tt04.tiktokcdn-us.com/game/stream-1273527332006528333_ld5.flv?expire=1798387582&sign=d486f2ea6f1a3856c4c2d11d496a37a3
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",argurwaleksoglou
-https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273527806064067905_ld5.flv?expire=1798385469&sign=24f1c94e7d5b6269902617168676c2dc
+https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273527806064067905_ld5.flv?expire=1798387583&sign=0706966e1c73da4d253aa24607092e65
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",kallia_travels
-https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273527872501318977_ld5.flv?expire=1798385470&sign=f05a27c0b7d78cf1acf98b2a4a89972f
+https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273527872501318977_ld5.flv?expire=1798387583&sign=9c1915e17ac292dff997645b087e7070
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",arnaldomangini
-https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-4444062025269642109_ld5.flv?expire=1798385468&sign=714a6bf85373a1f20bce7342bdf17ff8
+https://pull-f5-tt03.tiktokcdn-us.com/stage/stream-4444062025269642109_ld5.flv?expire=1798387584&sign=907d68e6d0ec1a663cc373588cac0705
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",athens_walks
-https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273527786672489793_ld5.flv?expire=1798385471&sign=119a02568d34d0267cd99ed3cd77727e
+https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273527786672489793_ld5.flv?expire=1798387585&sign=420fbea9aea39f0e6a3ede885ec4a8d7
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",aliotiko.koritsi
-https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273527854249542977_ld5.flv?expire=1798385472&sign=722f11e67a80a55240f669b5c2b40837
+https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273527854249542977_ld5.flv?expire=1798387585&sign=9af8b637f5a3daacfd189a5ec01377ab
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",mairi_mihoy_official
-https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273525271831774529_ld5.flv?expire=1798385472&sign=f719f6adae7a394c106389073476f3fa
+https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273525271831774529_ld5.flv?expire=1798387586&sign=a59b7df455bcf6b51627d55785364b1c
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",ckgallery_
+https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273528023499146561_ld5.flv?expire=1798387586&sign=ec0b586246d5ba6f5ba6397023f46dc4
