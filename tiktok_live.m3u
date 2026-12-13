@@ -1,9 +1,13 @@
 #EXTM3U $BorpasFileFormat="1" $NestedGroupsSeparator="/"
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",mainandros1
+https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273525384172012865_ld5.flv?expire=1798358769&sign=4071bbde24f9d1cbf2ed8ddf3f5a9ed6
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",androniki.nikaki2
+https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273526081971815745_ld5.flv?expire=1798358771&sign=3143e52614efe462a782780f3d72c5cc
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",d0nalduck7
-https://pull-f5-tt04.tiktokcdn-us.com/game/stream-1273524397538018637_ld5.flv?expire=1798356662&sign=a44d508b4f7b9c5a073e3e1cf5727439
+https://pull-f5-tt04.tiktokcdn-us.com/game/stream-1273524397538018637_ld5.flv?expire=1798358774&sign=8532637b1da44c268a3839d318db6d3f
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",pantelis_kaf
-https://pull-flv-f77-tt04.tiktokcdn-us.com/game/stream-1273525947014055245_ld5.flv?expire=1798356666&sign=7c6a8afba3a8a900e07ea890287bb1c2
+https://pull-flv-f77-tt04.tiktokcdn-us.com/game/stream-1273525947014055245_ld5.flv?expire=1798358778&sign=af85fefefb57bc16986b1f2068afa560
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",liaaksm
-https://pull-f5-tt04.tiktokcdn-us.com/game/stream-1273525605027546445_ld5.flv?expire=1798356669&sign=cd4ce71941c94bfd49d702cb98890fd6
+https://pull-f5-tt04.tiktokcdn-us.com/game/stream-1273525605027546445_ld5.flv?expire=1798358780&sign=0acd50b9747f39153b54019131782591
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",mairi_mihoy_official
-https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273525271831774529_ld5.flv?expire=1798356674&sign=7a832e8567ae967eeedd9bb4668011e9
+https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273525271831774529_ld5.flv?expire=1798358785&sign=a47ee557aaacb4bb260e65198d2a987a
