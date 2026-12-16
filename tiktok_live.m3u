@@ -1,5 +1,7 @@
 #EXTM3U $BorpasFileFormat="1" $NestedGroupsSeparator="/"
-#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",pounentism
-https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273542794359866689_ld5.flv?expire=1798612260&sign=d8b7deb8a8679d1a0e70e7f04b91d065
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",mainandros1
-https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273542901733262657_ld5.flv?expire=1798612260&sign=c423ae620843811215fdbe2dbf9a5cf4
+https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273542901733262657_ld5.flv?expire=1798614337&sign=5ae6a77365fac2a3feba11d2865a826a
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",pounentism
+https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273542794359866689_ld5.flv?expire=1798614337&sign=fbc0bc4872509cc0e15c9701188ff829
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",liaaksm
+https://pull-flv-f77-tt04.tiktokcdn-us.com/game/stream-1273543196139324749_ld5.flv?expire=1798614349&sign=0a6d93f0adb081799059e3fe6da55fa1
