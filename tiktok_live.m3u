@@ -1,7 +1,13 @@
 #EXTM3U $BorpasFileFormat="1" $NestedGroupsSeparator="/"
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",mainandros1
+https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273629754293224769_ld5.flv?expire=1799919067&sign=b6fe4a68b7fde2e8a3fa04aaf0b1848a
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",evakimast
+https://pull-flv-f77-tt04.tiktokcdn-us.com/game/stream-1273630783139743053_ld5.flv?expire=1799919073&sign=973e0be435c563b6d909cecd8ea79151
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",kaiti605
-https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273630278614517057_ld5.flv?expire=1799917562&sign=5e071f708daec34f0257eec91cfe289c
+https://pull-f5-tt04.tiktokcdn-us.com/stage/stream-1273630278614517057_ld5.flv?expire=1799919077&sign=aedb691e9d12e4722745b93e8efa191e
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",pantelis_kaf
-https://pull-flv-f77-tt04.tiktokcdn-us.com/game/stream-1273630309015356749_ld5.flv?expire=1799917565&sign=d9a34b9a21ff1154d55878733ca93f19
+https://pull-flv-f77-tt04.tiktokcdn-us.com/game/stream-1273630309015356749_ld5.flv?expire=1799919079&sign=f55b4ada9a777e37da2f073b7d73d294
+#EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",pafi_luvz
+https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273630845551510849_ld5.flv?expire=1799919079&sign=0efcb1035546ec71d001a04bbbc61881
 #EXTINF:-1 group-title="TikTok Live" tvg-logo="https://www.tiktok.com/favicon.ico" tvg-id="simpleTVFakeEpgId" $ExtFilter="TikTok live",mairi_mihoy_official
-https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273630598121129281_ld5.flv?expire=1799917578&sign=955eeb41f2561138ab51c169bf6c8b42
+https://pull-flv-f77-tt04.tiktokcdn-us.com/stage/stream-1273630813741385025_ld5.flv?expire=1799919088&sign=4bcaa1b209ae74c529645c362e50b440
